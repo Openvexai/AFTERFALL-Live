@@ -1,1 +1,21 @@
-On
+
+[
+  {
+    "title": "AFTERFALL: SEASON UPDATE",
+    "text": "A new night operation is ready. Follow the repository for official updates.",
+    "image_url": "https://example.com/update.jpg",
+    "url": "https://github.com/Openvexai/AFTERFALL-Live"
+  },
+  {
+    "title": "OPERATOR FIELD REPORT",
+    "text": "Check operator announcements and upcoming events.",
+    "image_url": "https://example.com/operator.jpg",
+    "url": "https://github.com/Openvexai/AFTERFALL-Live"
+  },
+  {
+    "title": "COMMUNITY SIGNAL",
+    "text": "Visit the project repository for development news.",
+    "image_url": "https://example.com/community.jpg",
+    "url": "https://github.com/Openvexai/AFTERFALL-Live"
+  }
+]
