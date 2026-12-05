@@ -1,11 +1,41 @@
 {
-  "wheel_version": 1,
-  "rewards": [
+  "banners": [
     {
-      "item_id": "skin_example_001",
-      "enabled": false,
-      "weight": 1
+      "title": "GUN LEGEND",
+      "sub": "PLAY NOW - FREE",
+      "badge": "NEW",
+      "image_url": "",
+      "url": "https://example.com"
+    },
+    {
+      "title": "",
+      "sub": "",
+      "badge": "",
+      "image_url": "https://raw.githubusercontent.com/Openvexai/AFTERFALL-Live/refs/heads/main/ads/banner1.png",
+      "url": "https://t.me/openvex_offical"
     }
   ],
-  "note": "This file controls wheel eligibility only. Never use it as the ownership database."
+  "cards": [
+    { "title": "GUN LEGEND", "sub": "SEASON 1 - TIER 1", "badge": "TIER 1", "image_url": "", "url": "https://example.com" },
+    { "title": "WEEKLY EVENT", "sub": "DOUBLE REWARDS", "badge": "HOT", "image_url": "", "url": "" },
+    { "title": "JOIN THE CLAN", "sub": "t.me/openvex_offical", "badge": "", "image_url": "", "url": "https://t.me/openvex_offical" },
+    { "title": "AFTERFALL ON RUBIKA", "sub": "rubika.ir/openvex", "badge": "", "image_url": "", "url": "https://rubika.ir/openvex" },
+    { "title": "ADVERTISE HERE", "sub": "OPEN THE ADS TAB", "badge": "AD", "image_url": "", "url": "" }
+  ],
+  "popup": {
+    "enabled": true,
+    "id": "launch-001",
+    "once": false,
+    "media": "image",
+    "media_url": "https://raw.githubusercontent.com/Openvexai/AFTERFALL-Live/refs/heads/main/ads/popup1.jpg",
+    "title": "NEW SEASON IS LIVE",
+    "text": "Tap OPEN to read more.",
+    "button": "OPEN",
+    "url": "https://t.me/openvex_offical"
+  },
+  "contact": {
+    "telegram": "https://t.me/openvex_offical",
+    "rubika": "https://rubika.ir/openvex",
+    "note": "Want to promote your game, channel or product inside AFTERFALL? Fill in the form and send it to us on Telegram or Rubika."
+  }
 }
